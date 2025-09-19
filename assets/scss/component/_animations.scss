@@ -1,0 +1,45 @@
+@use "../utils" as *;
+
+@keyframes zoom-a {
+  0% {
+    background-size: 100% auto;
+  }
+  100% {
+    background-size: 120% auto;
+  }
+}
+
+@keyframes zoom-b {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.4);
+  }
+}
+
+@keyframes tptranslateY2 {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-40px);
+  }
+}
+
+.zoom-x {
+  animation: zoom-a 10s linear infinite alternate;
+}
+
+.tptranslateY2 {
+  animation: tptranslateY2 2s infinite alternate;
+}
+
+@keyframes scroll2 {
+  0% {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 5.313rem));
+  }
+}

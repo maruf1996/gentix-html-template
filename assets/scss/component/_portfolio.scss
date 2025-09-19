@@ -1,0 +1,121 @@
+@use "../utils" as *;
+
+.pt-portfolio-section {
+  .description {
+    color: var(--pt-paragraph);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    max-width: 630px;
+    @media #{$lg} {
+      text-align: center;
+      margin: auto;
+      margin-top: 20px;
+    }
+  }
+  .portfolio-swiper {
+    margin: 0 -174px 0 -125px;
+    @media #{$sm} {
+      margin: 0 20px;
+    }
+    .swiper-wrapper {
+      .portfolio-slider {
+        .img {
+          border-radius: 10px;
+          &::before {
+            position: absolute;
+            content: "";
+            width: 100%;
+            height: 100%;
+            background: rgb(217, 217, 217, 0.3);
+            transition: 0.3s;
+            opacity: 0;
+            visibility: hidden;
+          }
+          .text {
+            left: 40px;
+            bottom: 30px;
+            z-index: 2;
+            transition: 0.3s;
+            opacity: 0;
+            visibility: hidden;
+            .category {
+              color: var(--pt-white);
+              margin-bottom: 3px;
+            }
+            .title {
+              font-size: 24px;
+              font-weight: 800;
+              line-height: 34px;
+              a {
+                color: var(--pt-white);
+                transition: 0.3s;
+                &:hover {
+                  color: var(--pt-primary);
+                }
+              }
+            }
+          }
+          .shape-1 {
+            left: 0;
+            bottom: 0;
+            transition: 0.3s;
+            opacity: 0;
+            visibility: hidden;
+          }
+          .shape-2 {
+            left: 0;
+            bottom: 0;
+            transition: 0.3s;
+            opacity: 0;
+            visibility: hidden;
+          }
+          &:hover {
+            &::before {
+              opacity: 1;
+              visibility: visible;
+            }
+            .text,
+            .shape-1,
+            .shape-2 {
+              opacity: 1;
+              visibility: visible;
+            }
+          }
+        }
+      }
+    }
+  }
+  .portfolio-bottom {
+    margin-top: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    svg {
+      @media #{$xl} {
+        max-width: 700px !important;
+      }
+      @media #{$lg} {
+        max-width: 600px !important;
+      }
+      @media #{$md} {
+        max-width: 300px !important;
+      }
+      @media #{$sm} {
+        max-width: 200px !important;
+      }
+      @media #{$xs} {
+        display: none;
+      }
+    }
+    .portfolio-bottom-content {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      a {
+        color: var(--pt-primary);
+      }
+    }
+  }
+}

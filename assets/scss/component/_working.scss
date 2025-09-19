@@ -1,0 +1,102 @@
+@use "../utils" as *;
+
+.pt-working-section {
+  .working-item {
+    border-radius: 10px;
+    background: radial-gradient(
+      231% 135.8% at 0.9% 2.98%,
+      rgba(255, 255, 255, 0.12) 0%,
+      rgba(255, 255, 255, 0.06) 100%
+    );
+    backdrop-filter: blur(21px);
+    padding: 80px 40px;
+    @media #{$xl} {
+      padding: 60px 20px;
+    }
+    .title {
+      color: var(--pt-white);
+      text-align: center;
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 37px;
+      margin-bottom: 15px;
+    }
+    .text {
+      text-align: center;
+      font-size: 16px;
+      line-height: 28px;
+    }
+    .number {
+      position: absolute;
+      top: 175px;
+      left: 80px;
+      -webkit-text-stroke-width: 1px;
+      -webkit-text-stroke-color: var(--pt-white);
+      font-size: 50px;
+      font-weight: 900;
+      line-height: 60px;
+      opacity: 0.15;
+      color: transparent;
+    }
+    .item-shape-1 {
+      display: flex;
+      align-items: center;
+      gap: 104px;
+      position: absolute;
+      left: calc(-50% + -13px);
+      top: 50%;
+      transform: translate(-50%, -50%);
+      @media #{$xl} {
+        gap: 40px;
+        left: calc(-50% - -10px);
+        span {
+          svg {
+            width: 90%;
+          }
+        }
+      }
+      @media #{$lg} {
+        display: none;
+      }
+      .clients {
+        .client-number {
+          color: var(--pt-white);
+          font-size: 50px;
+          font-weight: 800;
+          line-height: 60px;
+        }
+        .client-text {
+          font-size: 18px;
+          font-weight: 400;
+          line-height: 28px;
+        }
+      }
+      &.style-2 {
+        right: calc(-50% + -9px);
+        left: auto;
+        transform: translate(50%, -50%);
+        gap: 65px;
+        @media #{$xl} {
+          gap: 20px;
+          right: calc(-50% - 17px);
+        }
+      }
+    }
+  }
+  .shapes {
+    padding-top: 50%;
+    @media #{$lg} {
+      display: none;
+    }
+    .shape-1 {
+      svg {
+        width: 100% !important;
+      }
+    }
+    .shape-2 {
+      text-align: center;
+      padding-bottom: 50px;
+      margin-top: -13px;
+    }
+  }
+}

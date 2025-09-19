@@ -1,0 +1,45 @@
+@use "../utils" as *;
+
+.pt-brand-section {
+  .brand-section-title {
+    .count {
+      color: var(--pt-primary);
+      font-size: 80px;
+      line-height: 90px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      @media #{$xxl} {
+        font-size: 64px;
+        margin-bottom: 5px;
+      }
+      @media #{$sm} {
+        font-size: 56px;
+      }
+    }
+    .text {
+      font-size: 36px;
+      line-height: 46px;
+      color: var(--pt-white);
+      font-weight: 700;
+      @media #{$xxl} {
+        font-size: 32px;
+      }
+      @media #{$sm} {
+        font-size: 28px;
+        line-height: 40px;
+      }
+    }
+  }
+  .brand-slider-wrapper {
+    gap: 85px;
+    .brand-slider-item {
+      gap: 85px;
+      -webkit-animation: scroll2 18s linear infinite;
+      animation: scroll2 18s linear infinite;
+    }
+    &:hover .brand-slider-item {
+      -webkit-animation-play-state: paused;
+      animation-play-state: paused;
+    }
+  }
+}

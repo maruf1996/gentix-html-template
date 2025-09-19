@@ -1,0 +1,19 @@
+@use "../utils" as *;
+
+.pt-faq-section {
+  .mb-60 {
+    @media #{$md} {
+      margin-bottom: 20px;
+    }
+  }
+  .faq-img {
+    img {
+      @media #{$xl} {
+        width: 100%;
+      }
+      @media #{$md} {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+@use "../utils" as *;
+
+.pt-team-section {
+  .team-item {
+    .img {
+      .social-icons {
+        top: 20px;
+        right: 20px;
+        .social-icon-btn {
+          width: 40px;
+          height: 40px;
+          border-radius: 5px;
+          background-color: var(--pt-primary);
+          color: var(--pt-white);
+          font-size: 18px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 10px;
+        }
+        ul {
+          li {
+            a {
+              width: 40px;
+              height: 40px;
+              border-radius: 5px;
+              background-color: var(--pt-white);
+              color: var(--pt-black);
+              font-size: 18px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              transition: 0.5s;
+              margin-top: -200px;
+              &:hover {
+                background-color: var(--pt-primary);
+                color: var(--pt-white);
+              }
+            }
+          }
+          li + li {
+            margin-top: 10px;
+          }
+        }
+        &:hover {
+          ul {
+            li {
+              a {
+                margin-top: 0;
+              }
+            }
+          }
+        }
+      }
+    }
+    .team-content {
+      width: 100%;
+      padding: 15px 0;
+      margin-bottom: -150px;
+      transition: 0.3s;
+      &::before {
+        position: absolute;
+        width: 455px;
+        height: 300px;
+        border-radius: 100%;
+        background: rgba(17, 24, 39, 0.8);
+        content: "";
+        top: 0px;
+        left: -20px;
+        @media #{$xl} {
+          width: 390px;
+        }
+        @media #{$lg} {
+          left: -52px;
+        }
+        @media #{$md} {
+          width: 105%;
+          left: -7px;
+        }
+      }
+      .title {
+        color: var(--pt-primary);
+        text-align: center;
+        position: relative;
+      }
+      .name {
+        text-align: center;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 30px;
+        position: relative;
+        margin-bottom: 12px;
+        a {
+          color: var(--pt-white);
+          transition: 0.3s;
+          &:hover {
+            color: var(--pt-primary);
+          }
+        }
+      }
+      .meta {
+        gap: 40px;
+        &::after {
+          position: absolute;
+          width: 1px;
+          height: 100%;
+          content: "";
+          background-color: var(--pt-primary);
+        }
+        .meta-info {
+          gap: 8px;
+          a {
+            color: var(--pt-paragraph);
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 16px;
+          }
+          i {
+            color: var(--pt-primary);
+            font-size: 12px;
+          }
+        }
+      }
+    }
+    &:hover {
+      .team-content {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

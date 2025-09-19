@@ -1,0 +1,55 @@
+@use "../utils" as *;
+
+.accordion {
+  .accordion-item {
+    border-radius: 5px;
+    background-color: transparent;
+    border: none;
+    .accordion-header {
+      .accordion-button {
+        border-radius: 5px;
+        padding: 25px 30px;
+        font-family: var(--pt-heading-fonts);
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 26px;
+        color: var(--pt-white);
+        background-color: #111827;
+        position: relative;
+        @media #{$lg} {
+          padding-right: 37px;
+        }
+        &:focus {
+          box-shadow: none;
+        }
+        &::after {
+          background-image: none;
+          content: "\f070";
+          font-family: var(--fa-style-family, "Font Awesome 6 Pro");
+          position: absolute;
+          right: 30px;
+          top: 25px;
+        }
+      }
+      .accordion-button:not(.collapsed) {
+        box-shadow: none;
+        background-color: var(--pt-primary);
+        border-radius: 5px 5px 0px 0px;
+        &::after {
+          content: "\f06e";
+          transform: none;
+        }
+      }
+    }
+    .accordion-body {
+      background-color: #111827;
+      padding: 30px;
+      color: var(--Black-04, #dedede);
+      font-size: 16px;
+      line-height: 28px;
+    }
+  }
+  .accordion-item + .accordion-item {
+    margin-top: 30px;
+  }
+}

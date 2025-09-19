@@ -1,0 +1,66 @@
+@use "../utils" as *;
+
+.primary-btn {
+  background: var(--pt-primary);
+  display: inline-flex;
+  padding: 8px 8px 8px 40px;
+  align-items: center;
+  gap: 20px;
+  border-radius: 50px;
+  border: 1px solid #9b9b9c;
+  color: var(--pt-white);
+  text-align: right;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  text-transform: capitalize;
+  transition: 0.4s ease-in-out;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  i {
+    width: 44px;
+    height: 44px;
+    background: var(--pt-white);
+    color: var(--pt-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    transform: rotate(-50deg);
+    flex-shrink: 0;
+    transition: 0.4s ease-in-out;
+  }
+  &:hover {
+    background-color: var(--pt-black);
+    color: var(--pt-white);
+  }
+  &.white-btn {
+    &:hover {
+      background-color: var(--pt-white);
+      color: var(--pt-black);
+      i {
+        background: var(--pt-black);
+        color: var(--pt-white);
+      }
+    }
+  }
+}
+
+.small-btn {
+  padding: 8px 15px;
+  background-color: var(--pt-primary);
+  color: var(--pt-white);
+  border-radius: 5px;
+  @media #{$sm} {
+    padding: 5px 10px;
+  }
+}
+
+.link-btn {
+  color: var(--pt-white);
+  gap: 5px;
+  i {
+    transform: rotate(-50deg);
+  }
+}

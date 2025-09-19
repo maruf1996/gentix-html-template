@@ -1,0 +1,128 @@
+@use "../utils" as *;
+
+.pt-testimonial-section {
+  .testimonial-main {
+    top: 50%;
+    transform: translateY(-50%);
+    padding-right: 60px;
+    @media #{$xxl} {
+      padding-right: 20px;
+      margin-left: -80px;
+    }
+    @media #{$lg} {
+      margin-left: 0;
+      padding: 0 30px;
+    }
+    @media #{$xs} {
+      padding: 0 10px;
+    }
+    .section-title {
+      @media #{$xs} {
+        margin-bottom: 30px;
+        text-align: center;
+      }
+    }
+    .testimonial-swiper {
+      background: #03031b;
+      border-radius: 10px;
+      overflow: hidden;
+      .testimonial-slider {
+        gap: 40px;
+        background: #111827;
+        border-radius: 10px;
+        padding: 60px;
+        @media #{$xxl} {
+          padding: 40px;
+        }
+        @media #{$xs} {
+          padding: 20px;
+        }
+        .img {
+          flex-shrink: 0;
+          @media #{$md} {
+            display: none;
+          }
+        }
+        .content {
+          .review {
+            margin-bottom: 30px;
+            svg {
+              @media #{$xs} {
+                display: none;
+              }
+            }
+            .start {
+              span {
+                i {
+                  color: var(--pt-primary);
+                }
+              }
+            }
+          }
+          .comment {
+            margin-bottom: 30px;
+            p {
+              font-size: 20px;
+              line-height: 34px;
+              @media #{$xxl} {
+                font-size: 16px;
+                line-height: 30px;
+              }
+            }
+          }
+          .user {
+            .name {
+              color: var(--pt-white);
+              font-size: 22px;
+              line-height: 30px;
+              font-weight: 600;
+              margin-bottom: 8px;
+            }
+            .title {
+              font-size: 20px;
+              line-height: 30px;
+            }
+          }
+          .icon-img {
+            @media #{$xs} {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+    .testimonial-nav {
+      display: inline-flex;
+      border: 2px solid var(--pt-white);
+      padding: 9px 20px;
+      gap: 35px;
+      border-radius: 27px;
+      position: absolute;
+      top: 40px;
+      right: 60px;
+      @media #{$xxl} {
+        right: 20px;
+      }
+      @media #{$lg} {
+        right: 30px;
+      }
+      @media #{$sm} {
+        display: none;
+      }
+      .next {
+        &::before {
+          position: absolute;
+          width: 2px;
+          height: 100%;
+          background-color: var(--pt-white);
+          content: "";
+          top: 0;
+          left: 50px;
+        }
+      }
+      i {
+        color: var(--pt-white);
+      }
+    }
+  }
+}
